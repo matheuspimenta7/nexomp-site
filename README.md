@@ -16,6 +16,6 @@ npm run build    # gera a pasta dist/ para publicar
 
 ## Publicação
 
-O site é publicado no GitHub Pages pelo arquivo `.github/workflows/deploy.yml`:
-cada envio para a branch `main` gera o build e atualiza o site sozinho.
-Para ativar, em **Settings → Pages → Build and deployment → Source**, escolha **GitHub Actions**.
+O site é hospedado na Vercel, ligada a este repositório: cada envio para a branch `main`
+gera o build e atualiza o site sozinho. As configurações ficam em `vercel.json`
+(build do Vite, pasta `dist` e cabeçalhos de segurança e cache).
