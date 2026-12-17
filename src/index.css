@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+/*
+  Nexo — sistema visual (referência: sites de software financeiro claros)
+  Contraste: todo texto passa de 7:1 sobre o fundo, exceto títulos grandes (> 4.5:1).
+  Fundo branco e cinza-azulado alternados; o degradê azul só no topo e na chamada final.
+*/
+@theme {
+  --font-sans: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #ffffff;
+  --color-mist: #f6f8f8;      /* faixa clara alternada */
+  --color-mist2: #e8ecee;     /* faixa clara mais marcada */
+  --color-navy-deep: #071026;
+  --color-ink: #0b1324;       /* títulos — 18:1 no branco */
+  --color-body: #334155;      /* texto corrido — 10:1 no branco */
+  --color-muted: #475569;     /* texto secundário — 7.5:1 no branco */
+  --color-line: #dbe2ec;
+  --color-brand: #1d4ed8;     /* azul de destaque — 6.7:1 no branco */
+  --color-brand-dark: #1e3a8a;
+  --color-brand-soft: #e8efff;
+  --color-navy: #0a1733;      /* faixa escura e rodapé */
+  --color-gold: #f2c94c;      /* dourado: só sobre fundos escuros */
+  --color-gold-ink: #8a5a00;  /* dourado legível sobre branco — 6:1 */
+  --color-wa: #25d366;        /* verde WhatsApp: só ações de conversa */
+  --color-wa-dark: #1ebe5a;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+    background: var(--color-paper);
+    color: var(--color-body);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  html, body { overflow-x: clip; }
+  h1, h2, h3 { font-family: var(--font-display); color: var(--color-ink); text-wrap: balance; letter-spacing: -0.01em; }
+  p { text-wrap: pretty; }
+  ::selection { background: var(--color-brand); color: #fff; }
+  :focus-visible { outline: 3px solid #f59e0b; outline-offset: 3px; border-radius: 8px; }
+}
+
+.bg-hero { background: linear-gradient(120deg, #0b2a6f 0%, #1d4ed8 52%, #3f3cc7 100%); }
+.bg-navy-hero { background: radial-gradient(1200px 600px at 85% 10%, #13306e 0%, transparent 60%), linear-gradient(180deg, #0a1733 0%, #081229 100%); }
+.text-gold-shine { color: #f2c94c; background: linear-gradient(100deg, #f7dc7b 0%, #f2c94c 45%, #e5b53a 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.shadow-mock { box-shadow: 0 1px 2px rgba(15,23,42,.06), 0 24px 60px -24px rgba(15,23,42,.28); }
+.blink { animation: blink 1.4s ease-in-out infinite; }
+@keyframes blink { 50% { opacity: .3; } }
+.marquee { animation: marquee 40s linear infinite; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .blink, .marquee { animation: none; }
+}
