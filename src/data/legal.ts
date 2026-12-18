@@ -48,6 +48,10 @@ export const PRIVACY: LegalDoc = {
     { h: '5. Tempo de Armazenamento', p: ['Os dados são mantidos apenas pelo tempo necessário para cumprir as finalidades acima ou pelos prazos exigidos por lei (como prazos fiscais e o prazo mínimo de 6 meses para registros de acesso previsto no Marco Civil da Internet).'] },
     { h: '6. Direitos do Titular e Contato (Encarregado / DPO)', p: ['Você pode solicitar a qualquer momento a confirmação do tratamento, acesso, correção, anonimização, portabilidade, eliminação dos seus dados ou a revogação do seu consentimento.', 'Para exercer seus direitos, entre em contato diretamente pelo canal:'],
       ul: [`Responsável: ${LEGAL.controller}`, `E-mail: ${LEGAL.email}`] },
+    { h: '7. Aviso Legal', p: [
+      'A Nexomp oferece mentoria de caráter educacional sobre uso de inteligência artificial e organização financeira. Os encontros não constituem recomendação de compra ou venda de valores mobiliários nem promessa de rentabilidade. Todo investimento envolve risco.',
+      'Os dados de pesquisas citados no site trazem a fonte original. Claude é marca da Anthropic, ChatGPT é marca da OpenAI e Gemini é marca do Google; a Nexomp é independente e não tem vínculo com essas empresas.',
+    ] },
   ],
 };
 
