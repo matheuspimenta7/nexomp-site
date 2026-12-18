@@ -28,3 +28,8 @@ SVG = qualquer tamanho sem perder qualidade (site, gráfica). PNG = uso rápido 
 ## Tamanho mínimo
 - Logo com nome: 120 px de largura na tela (30 mm impresso).
 - Abaixo de 48 px use só o N. O favicon tem os vãos entre as peças um pouco abertos de propósito, para o N não virar um bloco em 16 px.
+
+## Vídeo de apresentação da logo
+- `video/nexomp-logo-apresentacao-vertical.mp4`: 1080×1920, 8 s (Reels e Stories)
+- `video/nexomp-logo-apresentacao-horizontal.mp4`: 1920×1080, 8 s (YouTube, LinkedIn, apresentações)
+- Sem áudio: a música entra no próprio Instagram, na hora de postar.
