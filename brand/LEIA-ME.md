@@ -14,7 +14,7 @@ Logo final: N de 4 peças + NEXOMP (Montserrat, convertida em curvas). Dourado s
 | Foto ou fundo colorido | `...-branco` |
 | Pronto com fundo azul | `...-fundo-azul.png` |
 | Só o N | `logo/nexomp-simbolo*.svg` |
-| Foto de perfil (Instagram, WhatsApp) | `icones/instagram-perfil.png` (1080 px, cabe no recorte redondo) |
+| Foto de perfil (Instagram, WhatsApp) | `icones/nexomp-perfil-3d-frente.png` (3D, recomendada) ou `icones/instagram-perfil.png` (plana). 1080 px, cabem no recorte redondo |
 | Aba do navegador | `icones/favicon.ico` (16/32/48) e `icones/favicon.svg` |
 | iPhone (tela inicial) | `icones/apple-touch-icon.png` (180 px) |
 | Android | `icones/icon-192.png`, `icon-512.png`, `icon-maskable-512.png` |
