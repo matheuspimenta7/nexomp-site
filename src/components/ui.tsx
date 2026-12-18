@@ -1,5 +1,6 @@
 import { animate, motion, useInView, useReducedMotion } from 'motion/react';
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
+import { LOGO_N, LOGO_VIEWBOX, LOGO_WORD } from '../data/logo';
 
 export const EASE = [0.22, 1, 0.36, 1] as const;
 
@@ -241,20 +242,23 @@ export function MaskReveal({ children, className = '' }: { children: ReactNode; 
   );
 }
 
-/** Logo Nexomp: duas colunas (você e o mercado) ligadas por uma faixa dourada. "Nexo" = ligação. */
+/** Logo Nexomp (versão principal horizontal, sem slogan): N de 4 peças + NEXOMP, em dourado. */
 export function Logo({ className = '', light = false }: { className?: string; light?: boolean }) {
+  const id = useId().replace(/:/g, '');
+  const fillN = light ? '#0a1733' : `url(#n${id})`;
+  const fillW = light ? '#0a1733' : `url(#w${id})`;
   return (
-    <span className={`inline-flex items-center gap-2.5 ${className}`}>
-      <svg viewBox="0 0 64 64" className="w-9 h-9" aria-hidden="true">
-        <defs>
-          <linearGradient id="nxg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#fbe7a1" /><stop offset="1" stopColor="#d9a92e" /></linearGradient>
-        </defs>
-        <rect width="64" height="64" rx="16" fill="#0a1733" stroke="#f2c94c" strokeOpacity="0.35" />
-        <rect x="14" y="15" width="9" height="34" rx="4.5" fill="#ffffff" />
-        <rect x="41" y="15" width="9" height="34" rx="4.5" fill="#ffffff" />
-        <path d="M18.5 19.5L45.5 44.5" stroke="url(#nxg)" strokeWidth="9" strokeLinecap="round" />
-      </svg>
-      <span className={`text-[24px] font-semibold tracking-[-0.035em] ${light ? 'text-navy' : 'text-white'}`}>nexo<span className={`font-light ${light ? 'text-gold-ink' : 'text-gold'}`}>mp</span></span>
-    </span>
+    <svg viewBox={LOGO_VIEWBOX} className={`h-[34px] w-auto ${className}`} role="img" aria-label="Nexomp">
+      <defs>
+        <linearGradient id={`n${id}`} x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="#f6de8f" /><stop offset="0.5" stopColor="#d4ab56" /><stop offset="1" stopColor="#a97f37" />
+        </linearGradient>
+        <linearGradient id={`w${id}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#ecd082" /><stop offset="1" stopColor="#c49a48" />
+        </linearGradient>
+      </defs>
+      {LOGO_N.map((d) => <path key={d} d={d} fill={fillN} />)}
+      <path d={LOGO_WORD} fill={fillW} />
+    </svg>
   );
 }
