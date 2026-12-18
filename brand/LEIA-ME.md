@@ -33,3 +33,4 @@ SVG = qualquer tamanho sem perder qualidade (site, gráfica). PNG = uso rápido 
 - `video/nexomp-logo-apresentacao-vertical.mp4`: 1080×1920, 8 s (Reels e Stories)
 - `video/nexomp-logo-apresentacao-horizontal.mp4`: 1920×1080, 8 s (YouTube, LinkedIn, apresentações)
 - Sem áudio: a música entra no próprio Instagram, na hora de postar.
+- `video/nexomp-comercial-3d-1080p60.mp4`: comercial 3D, 1920×1080, 60 fps, 15 s, sem áudio (código em `comercial-3d/`)
