@@ -22,8 +22,8 @@
   --color-brand-dark: #1e3a8a;
   --color-brand-soft: #e8efff;
   --color-navy: #0a1733;      /* faixa escura e rodapé */
-  --color-gold: #f2c94c;      /* dourado: só sobre fundos escuros */
-  --color-gold-ink: #8a5a00;  /* dourado legível sobre branco — 6:1 */
+  --color-gold: #d4ab56;      /* dourado da logo: só sobre fundos escuros — 8:1 no azul-marinho */
+  --color-gold-ink: #7a5a1f;  /* dourado da logo escurecido, legível sobre branco — 6.3:1 */
   --color-wa: #25d366;        /* verde WhatsApp: só ações de conversa */
   --color-wa-dark: #1ebe5a;
 }
@@ -47,7 +47,7 @@
 
 .bg-hero { background: linear-gradient(120deg, #0b2a6f 0%, #1d4ed8 52%, #3f3cc7 100%); }
 .bg-navy-hero { background: radial-gradient(1200px 600px at 85% 10%, #13306e 0%, transparent 60%), linear-gradient(180deg, #0a1733 0%, #081229 100%); }
-.text-gold-shine { color: #f2c94c; background: linear-gradient(100deg, #f7dc7b 0%, #f2c94c 45%, #e5b53a 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.text-gold-shine { color: #d4ab56; background: linear-gradient(100deg, #f6de8f 0%, #d4ab56 50%, #c49a48 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
 .shadow-mock { box-shadow: 0 1px 2px rgba(15,23,42,.06), 0 24px 60px -24px rgba(15,23,42,.28); }
 .blink { animation: blink 1.4s ease-in-out infinite; }
 @keyframes blink { 50% { opacity: .3; } }

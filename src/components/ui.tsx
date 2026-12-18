@@ -216,7 +216,7 @@ export function Btn({ href, onClick, variant = 'navy', children, className = '',
 }) {
   const v = {
     wa: 'bg-wa hover:bg-wa-dark text-[#052e16]',
-    gold: 'bg-gold hover:bg-[#f5d36a] text-navy',
+    gold: 'bg-gold hover:bg-[#e2c070] text-navy',
     navy: 'bg-navy hover:bg-[#13275a] text-white',
     outline: 'border border-navy/30 text-navy hover:border-navy',
     'outline-gold': 'border border-gold/70 text-gold hover:bg-gold/10',

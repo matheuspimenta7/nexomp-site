@@ -23,7 +23,7 @@ export function Header() {
   const go = (e: React.MouseEvent, id: string) => { e.preventDefault(); scrollToId(id); };
 
   return (
-    <header className={`fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow] duration-500 ${scrolled ? 'bg-navy/90 backdrop-blur-md shadow-[0_1px_0_rgba(242,201,76,0.15)]' : 'bg-transparent'}`}>
+    <header className={`fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow] duration-500 ${scrolled ? 'bg-navy/90 backdrop-blur-md shadow-[0_1px_0_rgba(212,171,86,0.18)]' : 'bg-transparent'}`}>
       <div className="mx-5 sm:mx-8">
         <div className="mx-auto max-w-[1200px] h-[76px] flex items-center justify-between gap-6">
           <a href="#topo" onClick={(e) => go(e, 'topo')} aria-label="Nexomp, início"><Logo /></a>
