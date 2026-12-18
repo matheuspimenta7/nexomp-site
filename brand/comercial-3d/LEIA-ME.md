@@ -18,3 +18,10 @@ node shoot.cjs fr 60 0 15
 ffmpeg -framerate 60 -i fr/f%04d.png -c:v libx264 -crf 16 -pix_fmt yuv420p -movflags +faststart comercial.mp4
 ```
 Para mudar textos: `gen_data.py` (precisa de `geo.py` e das fontes Montserrat em `fonts/`).
+
+## Versão Story (30 s, 1080×1920, 30 fps)
+Mesma cena com planos mais longos (`story.js`, tabela `MAP`) e câmera aberta para o vertical. Textos ficam fora das faixas que o Instagram cobre (perfil no topo, resposta embaixo).
+```bash
+PAGE=story.html VW=1080 VH=1920 node shoot.cjs frv 30 0 30
+ffmpeg -framerate 30 -i frv/f%04d.png -c:v libx264 -b:v 10M -pix_fmt yuv420p -movflags +faststart story.mp4
+```
