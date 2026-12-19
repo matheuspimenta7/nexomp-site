@@ -1,7 +1,7 @@
 import { FATOS } from '../data/mercado';
 import { CountUp, Eyebrow, Item, Reveal, Stagger, Title } from './ui';
 
-// Substitui os depoimentos: 10 dados públicos, cada um com fonte e link para conferir.
+// Logo abaixo do topo: os 3 dados que justificam a mentoria, cada um com fonte e link.
 export function Mercado() {
   return (
     <section id="mercado" className="bg-navy-deep px-5 sm:px-8 py-24 sm:py-32">
@@ -13,12 +13,12 @@ export function Mercado() {
           </div>
           <Reveal delay={0.3}>
             <p className="text-[17px] font-light leading-relaxed text-[#cbd5e1] max-w-[46ch]">
-              Reunimos os 10 dados mais relevantes de relatórios e pesquisas públicas, do Brasil e do mundo. Cada um tem o link da fonte original para você conferir.
+              Três números de pesquisas públicas que mostram por que dominar IA já faz diferença no salário e nos investimentos. Cada um tem o link da fonte original.
             </p>
           </Reveal>
         </div>
 
-        <Stagger as="ul" gap={0.07} delay={0.1} className="mt-14 grid md:grid-cols-2 gap-px bg-white/10 rounded-2xl overflow-hidden border border-white/10">
+        <Stagger as="ul" gap={0.07} delay={0.1} className="mt-14 grid md:grid-cols-3 gap-px bg-white/10 rounded-2xl overflow-hidden border border-white/10">
           {FATOS.map((f, i) => (
             <Item as="li" key={f.t} className="bg-navy-deep p-6 sm:p-8 flex flex-col">
               <div className="flex items-center justify-between gap-4">

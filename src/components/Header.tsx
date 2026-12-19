@@ -4,7 +4,6 @@ import { Logo, scrollToId } from './ui';
 
 const LINKS = [
   { id: 'como-funciona', label: 'Como funciona' },
-  { id: 'aprenda', label: 'O que você aprende' },
   { id: 'planos', label: 'Planos' },
   { id: 'duvidas', label: 'Dúvidas' },
 ];

@@ -9,7 +9,6 @@ import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { Journey } from './components/Journey';
 import { LegalModal } from './components/LegalModal';
-import { Learn } from './components/Learn';
 import { Mercado } from './components/Mercado';
 import { Mentor } from './components/Mentor';
 import { Numbers } from './components/Numbers';
@@ -29,11 +28,10 @@ export default function App() {
       <Header />
       <main>
         <Hero />
+        <Mercado />
         <Transform />
         <Numbers />
         <Journey />
-        <Learn />
-        <Mercado />
         <Mentor />
         <Values />
         <Pricing tier={tier} onTier={setTier} onChoose={choose} />
