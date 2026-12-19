@@ -21,7 +21,7 @@ export function Hero() {
             <Btn href={WA_DEFAULT()} external variant="wa">Conversar no WhatsApp</Btn>
             <Btn href="#planos" variant="outline-gold" onClick={(e) => { e.preventDefault(); scrollToId('planos'); }}>Ver planos</Btn>
           </motion.div>
-          <motion.a href="#transformacao" onClick={(e) => { e.preventDefault(); scrollToId('transformacao'); }}
+          <motion.a href="#contato" onClick={(e) => { e.preventDefault(); scrollToId('contato'); }}
             initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.6 }}
             className="mt-14 inline-flex items-center gap-3 text-[12px] font-medium uppercase tracking-[0.2em] text-[#aab6c8] hover:text-white">
             <span className="relative w-5 h-8 rounded-full border border-[#aab6c8]/70" aria-hidden="true">

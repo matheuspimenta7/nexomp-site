@@ -28,6 +28,8 @@ export default function App() {
       <Header />
       <main>
         <Hero />
+        {/* Captação de lead logo abaixo do topo: o site existe para gerar conversas. */}
+        <Contact objective={objective} onObjective={setObjective} tier={tier} billing={billing} onPlan={choose} />
         <Mercado />
         <Transform />
         <Numbers />
@@ -35,7 +37,6 @@ export default function App() {
         <Mentor />
         <Values />
         <Pricing tier={tier} onTier={setTier} onChoose={choose} />
-        <Contact objective={objective} onObjective={setObjective} tier={tier} billing={billing} onPlan={choose} />
         <CtaFinal />
         <Faq />
       </main>
