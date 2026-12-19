@@ -31,7 +31,7 @@ export default function App() {
         {/* Captação de lead logo abaixo do topo: o site existe para gerar conversas. */}
         <Contact objective={objective} onObjective={setObjective} tier={tier} billing={billing} onPlan={choose} />
         <Mercado />
-        <Transform />
+        <Transform onObjective={setObjective} />
         <Numbers />
         <Journey />
         <Mentor />

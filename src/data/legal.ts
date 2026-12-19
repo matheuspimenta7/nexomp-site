@@ -50,7 +50,7 @@ export const PRIVACY: LegalDoc = {
       ul: [`Responsável: ${LEGAL.controller}`, `E-mail: ${LEGAL.email}`] },
     { h: '7. Aviso Legal', p: [
       'A Nexomp oferece mentoria de caráter educacional sobre uso de inteligência artificial e organização financeira. Os encontros não constituem recomendação de compra ou venda de valores mobiliários nem promessa de rentabilidade. Todo investimento envolve risco.',
-      'Os dados de pesquisas citados no site trazem a fonte original. Claude é marca da Anthropic, ChatGPT é marca da OpenAI e Gemini é marca do Google; a Nexomp é independente e não tem vínculo com essas empresas.',
+      'Os dados de pesquisas citados no site trazem a fonte original. Marcas de terceiros eventualmente citadas pertencem aos seus titulares; a Nexomp é independente e não tem vínculo com essas empresas.',
     ] },
   ],
 };

@@ -13,10 +13,3 @@ export const FATOS: Fato[] = [
   { n: '9%', t: 'dos investidores brasileiros já usam assistentes de IA para se informar sobre investimentos, mais do que Facebook, e-mail, TikTok ou rádio.',
     fonte: 'Anbima · Raio X do Investidor Brasileiro, 9ª edição', data: 'abr/2026', url: 'https://www.anbima.com.br/pt_br/especial/raio-x-do-investidor-brasileiro.htm', onde: 'Brasil' },
 ];
-
-// Dado de apoio sobre o Claude, usado no bloco "As IAs que ensinamos".
-export const CLAUDE_BRASIL = {
-  t: 'O Brasil é o 3º país que mais usa o Claude no mundo (3,7% do uso global), atrás só dos EUA e da Índia.',
-  fonte: 'Anthropic Economic Index', data: 'set/2025',
-  url: 'https://www.anthropic.com/research/anthropic-economic-index-september-2025-report',
-};

@@ -15,7 +15,7 @@ export function Hero() {
           <Title as="h1" size="h1" dark text="Aprenda a usar a IA a favor dos seus investimentos" hl="a favor dos seus investimentos" baseClass="text-[#f6e7b8]" />
           <motion.p initial={{ opacity: 0, y: 24, filter: 'blur(6px)' }} animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }} transition={{ duration: 0.8, delay: 0.8, ease: EASE }}
             className="text-[18px] font-light leading-[1.6] text-[#e2e8f0] mt-7 max-w-[52ch]">
-            Mentoria por videochamada com mentores que usam IA no dia a dia. Você aprende a usar o Claude, o ChatGPT e o Gemini com método, e continua sendo quem decide.
+            Mentoria por videochamada com profissionais que usam IA no dia a dia. Você aprende a usar a IA e a criar prompts certeiros com método, e continua sendo quem decide.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 1.05, ease: EASE }} className="flex flex-wrap gap-3 mt-10">
             <Btn href={WA_DEFAULT()} external variant="wa">Conversar no WhatsApp</Btn>

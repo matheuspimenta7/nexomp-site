@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   buildDiagnosticMessage, buildMailtoHref, buildWhatsAppHref,
-  calculateAnnualPayment, FAQ_ITEMS, formatBRL, planLabel,
+  calculateAnnualPayment, FAQ_ITEMS, formatBRL, formatPhone, planLabel, validateLead,
 } from './nexoData';
 
 test('FAQ com ids únicos e respostas completas', () => {
@@ -26,4 +26,15 @@ test('formatação e mensagem', () => {
   assert.match(msg, /Me chamo Ana/);
   assert.ok(buildWhatsAppHref(msg).startsWith('https://wa.me/5511934641727?text='));
   assert.ok(buildMailtoHref(msg, 'Ana').startsWith('mailto:nexompinvestiment@gmail.com?subject='));
+});
+
+test('contato: nome, telefone e e-mail obrigatórios', () => {
+  assert.deepEqual(validateLead({ nome: '', telefone: '', email: '' }), { nome: false, telefone: false, email: false });
+  assert.deepEqual(validateLead({ nome: 'Ana', telefone: '(11) 91234-5678', email: 'ana@exemplo.com' }), { nome: true, telefone: true, email: true });
+  assert.equal(validateLead({ nome: 'Ana', telefone: '91234-5678', email: 'ana@' }).telefone, false);
+  assert.equal(formatPhone('11912345678'), '(11) 91234-5678');
+  assert.equal(formatPhone('1133334444'), '(11) 3333-4444');
+  const msg = buildDiagnosticMessage({ objetivo: 'X', plano: 'Y', nome: 'Ana', telefone: '(11) 91234-5678', email: 'ana@exemplo.com' });
+  assert.match(msg, /Telefone: \(11\) 91234-5678/);
+  assert.match(msg, /E-mail: ana@exemplo.com/);
 });

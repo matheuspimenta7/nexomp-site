@@ -12,19 +12,19 @@ export const NEXO_CONTACT = {
 
 export const OBJECTIVE_OPTIONS = [
   {
-    value: 'Investimentos: analisar empresas e organizar minha carteira com IA',
-    title: 'Investimentos',
-    subtitle: 'Analisar empresas e organizar minha carteira com IA',
+    value: 'Mentoria de IA para finanças',
+    title: 'IA para finanças',
+    subtitle: 'Investir e organizar minhas finanças com a ajuda da IA',
   },
   {
-    value: 'Renda: usar IA para criar um serviço ou negócio',
-    title: 'Renda',
-    subtitle: 'Usar IA para criar um serviço ou negócio',
+    value: 'Desenvolver com IA',
+    title: 'Desenvolver com IA',
+    subtitle: 'Automatizar tarefas, organizar e tirar projetos do papel',
   },
   {
-    value: 'Os dois: investimentos e renda com a mesma base',
+    value: 'Os dois: IA para finanças e para desenvolver',
     title: 'Os dois',
-    subtitle: 'Começar por um e levar a mesma base para o outro',
+    subtitle: 'IA para finanças e para desenvolver, com o mesmo método',
   },
 ] as const;
 
@@ -70,7 +70,7 @@ export const PLAN_TIERS: Record<PlanTierId, PlanTier> = {
     summary: 'Grupo de até 5 pessoas. Mesmo método, com troca entre participantes.',
     includes: [
       'Encontros ao vivo em grupo de até 5',
-      'Exercícios práticos de investimentos e renda',
+      'Exercícios práticos de finanças e de projetos com IA',
       'Biblioteca de prompts e estudos de caso',
       'Valores por pessoa',
     ],
@@ -122,12 +122,35 @@ export function buildDiagnosticMessage(params: {
   objetivo: string;
   plano: string;
   nome?: string;
+  telefone?: string;
+  email?: string;
   paymentNote?: string;
 }): string {
   const nome = params.nome?.trim() ?? '';
   const oi = nome ? `Olá! Me chamo ${nome}.` : 'Olá!';
+  const tel = params.telefone?.trim() ? `\nTelefone: ${params.telefone.trim()}` : '';
+  const mail = params.email?.trim() ? `\nE-mail: ${params.email.trim()}` : '';
   const pagamento = params.paymentNote ? `\nPagamento: ${params.paymentNote}` : '';
-  return `${oi} Vim pelo site da Nexomp.\nObjetivo: ${params.objetivo}\nPlano de interesse: ${params.plano}${pagamento}\nPodemos conversar?`;
+  return `${oi} Vim pelo site da Nexomp.\nPrioridade: ${params.objetivo}\nPlano de interesse: ${params.plano}${tel}${mail}${pagamento}\nPodemos conversar?`;
+}
+
+/** Validação simples dos campos obrigatórios do formulário de contato. */
+export function validateLead(v: { nome: string; telefone: string; email: string }) {
+  const digits = v.telefone.replace(/\D/g, '');
+  return {
+    nome: v.nome.trim().length >= 2,
+    telefone: digits.length >= 10 && digits.length <= 11,
+    email: /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.email.trim()),
+  };
+}
+
+/** Máscara de telefone brasileiro: (11) 91234-5678. */
+export function formatPhone(raw: string): string {
+  const d = raw.replace(/\D/g, '').slice(0, 11);
+  if (d.length <= 2) return d.length ? `(${d}` : '';
+  if (d.length <= 6) return `(${d.slice(0, 2)}) ${d.slice(2)}`;
+  if (d.length <= 10) return `(${d.slice(0, 2)}) ${d.slice(2, 6)}-${d.slice(6)}`;
+  return `(${d.slice(0, 2)}) ${d.slice(2, 7)}-${d.slice(7)}`;
 }
 
 export function buildWhatsAppHref(message: string): string {
@@ -219,11 +242,6 @@ export const FAQ_ITEMS: FaqItem[] = [
     answer: 'São ao vivo, por videochamada, com um mentor da Nexomp. O mentor compartilha a tela, você compartilha a sua, e vocês montam juntos os fluxos que você vai usar no dia a dia. Não há aulas gravadas.',
   },
   {
-    id: 'quais-ias',
-    question: 'Quais IAs vocês ensinam?',
-    answer: 'Somente três: o Claude, nosso foco principal, o ChatGPT e o Gemini. São as IAs que usamos de verdade no dia a dia. Outras ferramentas de IA ficam fora da mentoria.',
-  },
-  {
     id: 'pre-requisitos',
     question: 'Preciso saber programar ou já investir?',
     answer: 'Não. Tudo é feito em linguagem comum, sem código. Em investimentos, começamos pelos fundamentos, para que você consiga analisar uma empresa com critério próprio.',
@@ -240,7 +258,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     id: 'rotina',
-    question: 'Dá para estudar investimentos e renda ao mesmo tempo?',
+    question: 'Dá para estudar IA para finanças e para desenvolver ao mesmo tempo?',
     answer: 'Sim, mas sugerimos começar por um. A base é a mesma, então quando você passar para o segundo, quase tudo que construiu já serve.',
   },
   {

@@ -3,7 +3,7 @@ import { WA_DEFAULT } from './Header';
 import { Btn, EASE, Eyebrow, Icon, Item, Reveal, Stagger, Title } from './ui';
 
 const STEPS = [
-  { icon: Icon.question, t: 'Conversa inicial', d: 'Pelo WhatsApp, você conta seu momento e o que quer: investir melhor, gerar renda ou os dois.' },
+  { icon: Icon.question, t: 'Conversa inicial', d: 'Pelo WhatsApp, você conta seu momento e o que quer: IA para finanças, desenvolver com IA ou os dois.' },
   { icon: Icon.user, t: 'Diagnóstico do objetivo', d: 'No primeiro encontro, mapeamos o que você já sabe, as ferramentas que usa e onde quer chegar.' },
   { icon: Icon.layers, t: 'Plano de estudo', d: 'Você recebe uma trilha na ordem certa para o seu objetivo, sem conteúdo genérico.' },
   { icon: Icon.video, t: 'Encontros ao vivo', d: 'Por videochamada, com tela compartilhada, construindo os roteiros e análises juntos.' },
