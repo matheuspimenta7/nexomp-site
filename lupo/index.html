@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Lupo: o Brasil veste desde 1921 (conceito)</title>
+<meta name="description" content="Conceito de site para a Lupo: produtos explicados, cores, tecnologia da malha, rede de lojas e 105 anos de história." />
+<!-- Conceito, não é o site oficial: fora dos buscadores até a Lupo aprovar. -->
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#0e0f14" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-60 -40 540 600'%3E%3Cg fill='%230a6ea6'%3E%3Cpath d='M324.3 328.8C257.8 328.6 202.9 281.9 202.9 221V.2h-91.3V221c-.4 108 96.7 190 210.7 190.1h101.9l.1-82.2z'/%3E%3Cpath d='M424.3 475H323C171.500 475 41.900 366.700 41.100 223.500V0H0v221.900C0 387 148.700 512 323 512h101.300z'/%3E%3C/g%3E%3C/svg%3E" />
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="pular" href="#pecas">Pular para as peças</a>
+
+<header class="topo" id="topo">
+  <a class="marca" href="#inicio" aria-label="Lupo, voltar ao início"></a>
+  <nav class="menu" id="menu" aria-label="Principal">
+    <a href="#destaques">Destaques</a>
+    <a href="#cores">Cores</a>
+    <a href="#malha">Tecnologia</a>
+    <a href="#pecas">Peças</a>
+    <a href="#varejo">Lojas</a>
+    <a href="#historia">História</a>
+  </nav>
+  <button class="abre-sacola" id="abre-sacola" type="button">Sacola <b><span id="conta">0</span></b></button>
+  <button class="abre-menu" id="abre-menu" type="button" aria-expanded="false" aria-controls="menu"><i></i><i></i><span>Menu</span></button>
+</header>
+
+<main>
+  <section class="inicio" id="inicio">
+    <div class="fixo">
+      <div class="tear"><canvas id="malha-inicio" aria-hidden="true"></canvas></div>
+      <div class="turma" aria-hidden="true">
+        <img data-r="samba" alt="" /><img data-r="cor-vermelho" alt="" /><img data-r="amazing" alt="" /><img data-r="cor-royal" alt="" /><img data-r="ouro" alt="" />
+      </div>
+      <div class="chamada">
+        <h1>O Brasil veste Lupo desde 1921.</h1>
+        <div>
+          <p>Praticamente toda casa brasileira tem pelo menos uma peça Lupo. São 105 anos de malha e a mesma ordem de sempre: dar o nosso melhor.</p>
+          <p class="acoes"><a class="bt claro" href="#pecas">Ver as peças</a><a class="bt linha" href="https://www.lupo.com.br/pages/lojas" target="_blank" rel="noopener">Achar uma loja</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tira" aria-label="Condições da loja online">
+    <button type="button" id="cupom" class="oferta"><strong>15% off</strong><span id="cupom-txt">com o cupom BEMVINDO15. Toque para copiar.</span></button>
+    <div class="oferta"><strong>Frete grátis</strong><span>em compras acima de R$ 199.</span></div>
+    <div class="oferta"><strong>6x sem juros</strong><span>para parcelar a sua compra.</span></div>
+    <div class="oferta"><strong>30 dias</strong><span>para trocar com calma.</span></div>
+  </section>
+
+  <section class="palco trilho" id="destaques" aria-label="Destaques">
+    <div class="fixo" id="cenas"></div>
+  </section>
+
+  <section class="cores" id="cores" aria-labelledby="t-cores">
+    <div class="tinta" aria-hidden="true"></div>
+    <div class="cores-in">
+      <header><h2 id="t-cores">A cor certa para o seu 2027</h2><p>Cada desejo pede uma cor. Toque em uma e veja a virada.</p></header>
+      <p class="desejo" id="desejo" aria-live="polite">Paz</p>
+      <div class="moldura"><div class="fundo"></div><div class="gente" id="gente"></div></div>
+      <div class="cartela" id="cartela" role="group" aria-label="Escolha a cor"></div>
+      <div class="cor-peca" id="cor-peca"></div>
+    </div>
+  </section>
+
+  <section class="micro" id="malha" aria-labelledby="t-malha">
+    <div class="lente"><canvas id="malha-micro" role="img" aria-label="Ilustração da trama do tecido, muito ampliada"></canvas>
+      <button type="button" class="bt claro mini" id="costura" aria-pressed="false">Comparar com costura comum</button>
+      <small>Ilustração da trama, gerada em tempo real. Passe o cursor ou o dedo para puxar o fio.</small>
+    </div>
+    <div class="micro-txt">
+      <h2 id="t-malha">Conforto se vê de perto</h2>
+      <p>A Lupo fabrica a própria malha. Por isso cada peça pode ter a trama certa para o que ela precisa fazer.</p>
+      <div class="abas" id="abas" role="tablist" aria-label="Tecnologias"></div>
+      <div class="aba" id="aba" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="pecas" id="pecas" aria-labelledby="t-pecas">
+    <header>
+      <h2 id="t-pecas">Escolha sabendo o porquê</h2>
+      <p>Cada peça com nome inteiro, todas as cores num lugar só e três motivos para levar.</p>
+    </header>
+    <div class="filtros">
+      <div class="chips" id="chips" role="group" aria-label="Filtrar por tipo"></div>
+      <label class="ordem">Ordenar <select id="ordem"><option value="lupo">Seleção Lupo</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option></select></label>
+    </div>
+    <div class="grade" id="grade"></div>
+    <p class="nota" id="nota-catalogo"></p>
+  </section>
+
+  <section class="varejo trilho" id="varejo" aria-labelledby="t-varejo">
+    <div class="fixo">
+      <canvas id="pontos" aria-hidden="true"></canvas>
+      <div class="rotulos" id="rotulos" aria-hidden="true"></div>
+      <div class="falas">
+        <div class="fala"><h2 id="t-varejo">Cada ponto é uma loja</h2><p>O Grupo Lupo fechou 2025 com 922 lojas. Uma por uma, estão todas nesta tela.</p></div>
+        <div class="fala"><h2>Quatro bandeiras na rua</h2><p>759 lojas Lupo, 51 Lupo Sport, 45 Scala e 67 Trifil. A Lupo Sport foi a que mais cresceu em 2025.</p></div>
+        <div class="fala"><h2>Juntas, uma marca só</h2><p>Com os lojistas multimarcas, a Lupo chega a 34 mil pontos de venda. É difícil estar longe de uma peça nossa.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="balcao" aria-labelledby="t-balcao">
+    <div class="cem">
+      <div class="cem-grade" id="cem" role="img" aria-label="De cada 100 reais de receita líquida, 58 vêm do varejo multimarcas, 31 de franquias e lojas próprias, 7 de lojas de departamento e 4 de outros canais"></div>
+      <ul class="cem-leg"><li><i class="m"></i>58 multimarcas</li><li><i class="f"></i>31 franquias e lojas próprias</li><li><i class="d"></i>7 lojas de departamento</li><li><i class="o"></i>4 outros canais</li></ul>
+    </div>
+    <div class="balcao-txt">
+      <h2 id="t-balcao">De cada R$ 100 da Lupo, R$ 58 passam pelo balcão de um lojista multimarcas</h2>
+      <p>O varejo não é um canal da Lupo. É de onde ela vem e por onde ela chega: na loja de bairro, no centro da cidade, no shopping.</p>
+      <dl>
+        <div><dt data-n="774">774</dt><dd>lojas com caixa móvel. O vendedor cobra ao seu lado, sem fila.</dd></div>
+        <div><dt data-n="60" data-s="%">60%</dt><dd>das entregas em São Paulo saem das próprias lojas, mais perto de você.</dd></div>
+        <div><dt data-n="23">23</dt><dd>países recebem produtos do Grupo Lupo.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="vitrine" id="vitrine" aria-labelledby="t-vitrine">
+    <header><h2 id="t-vitrine">Monte a sua vitrine</h2><p>Escolha um modelo e veja a loja mudar de tamanho. Todos já saem com projeto, mobiliário, iluminação, letreiro e estoque inicial.</p></header>
+    <div class="rua"><div class="loja" id="loja">
+      <div class="letreiro" id="letreiro"></div>
+      <div class="vidro"><img data-r="cor-vermelho" alt="" /><img data-r="ouro" alt="" /><img data-r="cor-verde" alt="" /><img data-r="cor-royal" alt="" /></div>
+      <div class="porta"></div>
+    </div><div class="pessoa" aria-hidden="true"><img data-r="pijama-m" alt="" /></div></div>
+    <div class="modelos" id="modelos" role="group" aria-label="Modelos de loja"></div>
+    <div class="modelo-info" id="modelo-info" aria-live="polite"></div>
+    <p class="acoes"><a class="bt escuro" href="https://www.lupo.com.br/pages/franqueado" target="_blank" rel="noopener">Quero ser franqueado</a><a class="bt linha-e" href="https://www.lupo.com.br/pages/representantes" target="_blank" rel="noopener">Tenho loja e quero vender Lupo</a></p>
+  </section>
+
+  <section class="historia trilho" id="historia" aria-labelledby="t-hist">
+    <div class="fixo">
+      <div class="ceu"><i></i><i></i><i></i></div>
+      <div class="predio" id="predio" aria-hidden="true"></div>
+      <div class="hist-txt">
+        <h2 id="t-hist">O relógio que acertou uma cidade</h2>
+        <div class="ano" id="ano" aria-hidden="true"></div>
+        <ol class="marcos" id="marcos"></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="fim" id="fim">
+    <div class="tear"><canvas id="malha-fim" aria-hidden="true"></canvas></div>
+    <div class="fim-in">
+      <h2>Lupo é Lupo.</h2>
+      <p>Perto de casa ou na palma da mão, tem uma peça esperando por você.</p>
+      <p class="acoes"><a class="bt claro" href="https://www.lupo.com.br/pages/lojas" target="_blank" rel="noopener">Achar a loja mais próxima</a><a class="bt linha" href="https://www.lupo.com.br" target="_blank" rel="noopener">Comprar na loja oficial</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="rod-marca"></div>
+  <nav aria-label="Institucional"><h3>Lupo</h3><a href="https://www.lupo.com.br/pages/sobre-a-lupo" target="_blank" rel="noopener">Sobre a Lupo</a><a href="https://www.lupo.com.br/pages/lojas" target="_blank" rel="noopener">Lojas</a><a href="https://www.lupo.com.br/pages/franqueado" target="_blank" rel="noopener">Seja um franqueado</a><a href="https://www.lupo.com.br/pages/representantes" target="_blank" rel="noopener">Representantes</a><a href="https://www.lupo.com.br/pages/sustentabilidade" target="_blank" rel="noopener">Sustentabilidade</a></nav>
+  <nav aria-label="Ajuda"><h3>Ajuda</h3><a href="https://www.lupo.com.br/pages/politica-de-reembolso-e-devolucoes" target="_blank" rel="noopener">Trocas e devoluções</a><a href="https://www.lupo.com.br/pages/cupom-de-desconto" target="_blank" rel="noopener">Cupons</a><a href="https://www.lupo.com.br/pages/download-de-catalogos" target="_blank" rel="noopener">Catálogos</a></nav>
+  <div><h3>Fale com a Lupo</h3><p>Loja online <a href="tel:08007078240">0800 707 8240</a></p><p>SAC <a href="tel:08007078220">0800 707 8220</a></p><p>Lojistas <a href="tel:08007078100">0800 707 8100</a></p><p>Segunda a sexta, das 8h às 17h30</p></div>
+  <details><summary>Fontes dos números e datas</summary><p>Lojas, pontos de venda, canais, caixa móvel e exportação: Relatório da Administração e Demonstrações Financeiras 2025 da Lupo S.A. Modelos de loja: página Seja um Franqueado. Entregas em São Paulo: revista Consumidor Moderno, 2026. História: A Cidade ON Araraquara, 2021. Peças, preços e condições: lupo.com.br.</p></details>
+  <p class="aviso"><strong>Conceito de site, não oficial.</strong> Proposta criativa sem vínculo com a Lupo S.A. Marca, fotos e produtos pertencem à Lupo. A compra acontece só em lupo.com.br, e este site não coleta dados.</p>
+</footer>
+
+<dialog class="ficha" id="ficha" aria-labelledby="ficha-nome"></dialog>
+<dialog class="sacola" id="sacola" aria-labelledby="sac-t"></dialog>
+<div class="recado" id="recado" role="status"></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

@@ -1,4 +1,6 @@
 @import "tailwindcss";
+/* lupo/ é outro projeto: sem isto as classes dele entram no CSS deste site. */
+@source not "../lupo";
 
 /*
   Nexo — sistema visual (referência: sites de software financeiro claros)

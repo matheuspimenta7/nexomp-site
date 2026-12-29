@@ -1,0 +1,2549 @@
+{
+ "data": "2026-12-29",
+ "pecas": [
+  {
+   "id": "curve",
+   "nome": "Sutiã Curve Sem Costura",
+   "grupo": "Lingerie",
+   "trama": "brilho",
+   "resumo": "Sustentação de verdade, sem aro. Do P ao XG.",
+   "porques": [
+    [
+     "Malha dupla",
+     "Segura o busto sem precisar de aro."
+    ],
+    [
+     "Alças mais largas",
+     "Distribuem o peso e aliviam os ombros."
+    ],
+    [
+     "Bojo removível",
+     "Você decide com ou sem, todo dia."
+    ]
+   ],
+   "sku": "41318-001",
+   "cores": [
+    {
+     "codigo": "5810",
+     "nome": "Grená",
+     "hex": "#6d1f3f",
+     "fotos": [
+      "curve-5810-1",
+      "curve-5810-2"
+     ],
+     "url": "https://www.lupo.com.br/products/sutia-curve-sem-costura-feminino-lupo-93v5",
+     "preco": 18490,
+     "tamanhos": [
+      {
+       "v": 50522641170515,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50522641203283,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": false
+      },
+      {
+       "v": 50522641236051,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50522641268819,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": false
+      },
+      {
+       "v": 50522641301587,
+       "t": "XG",
+       "n": "52 a 54",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "codigo": "9990",
+     "nome": "Preta",
+     "hex": "#1a1a1d",
+     "fotos": [
+      "curve-9990-1",
+      "curve-9990-2"
+     ],
+     "url": "https://www.lupo.com.br/products/sutia-curve-sem-costura-feminino-lupo-k6z7",
+     "preco": 18490,
+     "tamanhos": [
+      {
+       "v": 50522645233747,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50522645266515,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50522645299283,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50522645332051,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      },
+      {
+       "v": 50522645364819,
+       "t": "XG",
+       "n": "52 a 54",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "6140",
+     "nome": "Natural Peach",
+     "hex": "#c9a493",
+     "fotos": [
+      "curve-6140-1",
+      "curve-6140-2"
+     ],
+     "url": "https://www.lupo.com.br/products/sutia-curve-sem-costura-feminino-lupo-eur8",
+     "preco": 18490,
+     "tamanhos": [
+      {
+       "v": 50522642219091,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50522642251859,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50522642284627,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50522642317395,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      },
+      {
+       "v": 50522642350163,
+       "t": "XG",
+       "n": "52 a 54",
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bambu",
+   "nome": "Sutiã Touch Bambu Sem Costura",
+   "grupo": "Lingerie",
+   "trama": "seamless",
+   "resumo": "Fio de bambu: toque fresco o dia inteiro.",
+   "porques": [
+    [
+     "Fio de bambu",
+     "Suave, respirável e com toque refrescante."
+    ],
+    [
+     "Sem costura",
+     "Nada marca e nada incomoda sob a roupa."
+    ],
+    [
+     "Costas regata",
+     "As alças ficam no lugar."
+    ]
+   ],
+   "sku": "41376-001",
+   "cores": [
+    {
+     "codigo": "6006",
+     "nome": "Nude",
+     "hex": "#cfaaa8",
+     "fotos": [
+      "bambu-6006-1",
+      "bambu-6006-2"
+     ],
+     "url": "https://www.lupo.com.br/products/sutia-fio-de-bambu-sem-costura-feminino-lupo-vle7",
+     "preco": 9190,
+     "tamanhos": [
+      {
+       "v": 50522661781587,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50522661814355,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50522661847123,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50522661879891,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "9990",
+     "nome": "Preta",
+     "hex": "#1a1a1d",
+     "fotos": [
+      "bambu-9990-1",
+      "bambu-9990-2"
+     ],
+     "url": "https://www.lupo.com.br/products/sutia-fio-de-bambu-sem-costura-feminino-lupo-oks0",
+     "preco": 9190,
+     "tamanhos": [
+      {
+       "v": 50522665091155,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50522665123923,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": false
+      },
+      {
+       "v": 50522665156691,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": false
+      },
+      {
+       "v": 50522665189459,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "basico",
+   "nome": "Sutiã Básico Sem Costura",
+   "grupo": "Lingerie",
+   "trama": "seamless",
+   "resumo": "O de todo dia. Sem aro e sem bojo.",
+   "porques": [
+    [
+     "Sem aro, sem bojo",
+     "Conforto primeiro, do PP ao GG."
+    ],
+    [
+     "Costas regata",
+     "Firmeza sem apertar."
+    ],
+    [
+     "Cartela enorme",
+     "São 21 cores no catálogo."
+    ]
+   ],
+   "sku": "41100-001",
+   "cores": [
+    {
+     "codigo": "0730",
+     "nome": "Pomodoro",
+     "hex": "#e8261c",
+     "fotos": [
+      "basico-0730-1",
+      "basico-0730-2"
+     ],
+     "url": "https://www.lupo.com.br/products/sutia-basico-sem-costura-feminino-lupo-vtas",
+     "preco": 4990,
+     "tamanhos": [
+      {
+       "v": 50522678394963,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50522678427731,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50522678460499,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50522678493267,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "2815",
+     "nome": "Royal",
+     "hex": "#27358f",
+     "fotos": [
+      "basico-2815-1",
+      "basico-2815-2"
+     ],
+     "url": "https://www.lupo.com.br/products/sutia-basico-sem-costura-feminino-lupo-l1vh",
+     "preco": 4990,
+     "tamanhos": [
+      {
+       "v": 50522682359891,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50522682392659,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50522682425427,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50522682458195,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "5140",
+     "nome": "Rosa Suave",
+     "hex": "#efc3cd",
+     "fotos": [
+      "basico-5140-1",
+      "basico-5140-2"
+     ],
+     "url": "https://www.lupo.com.br/products/sutia-basico-sem-costura-feminino-lupo-j8xq",
+     "preco": 4990,
+     "tamanhos": [
+      {
+       "v": 50522687930451,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50522687963219,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50522687995987,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50522688028755,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "5903",
+     "nome": "Marsala",
+     "hex": "#7c2f3c",
+     "fotos": [
+      "basico-5903-1",
+      "basico-5903-2"
+     ],
+     "url": "https://www.lupo.com.br/products/sutia-basico-sem-costura-feminino-lupo-1",
+     "preco": 4990,
+     "tamanhos": [
+      {
+       "v": 50522629767251,
+       "t": "PP",
+       "n": "34",
+       "ok": true
+      },
+      {
+       "v": 50522629800019,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50522629832787,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 46370467905619,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50522629865555,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "9990",
+     "nome": "Preta",
+     "hex": "#1a1a1d",
+     "fotos": [
+      "basico-9990-1",
+      "basico-9990-2"
+     ],
+     "url": "https://www.lupo.com.br/products/sutia-basico-sem-costura-feminino-lupo-b9tz",
+     "preco": 4990,
+     "tamanhos": [
+      {
+       "v": 50522672300115,
+       "t": "PP",
+       "n": "34",
+       "ok": true
+      },
+      {
+       "v": 50522672332883,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50522672365651,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50522672398419,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50522672431187,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "nome": "Top Power Básico Sem Costura",
+   "grupo": "Lingerie",
+   "trama": "canelado",
+   "resumo": "Tecido canelado com efeito power.",
+   "porques": [
+    [
+     "Malha dupla com power",
+     "Mais firmeza para o dia corrido."
+    ],
+    [
+     "Alças em elástico suave",
+     "Fixas e macias, não marcam."
+    ],
+    [
+     "Costas retas",
+     "Funciona como top sob a camisa aberta."
+    ]
+   ],
+   "sku": "41018-001",
+   "cores": [
+    {
+     "codigo": "6110",
+     "nome": "Baunilha",
+     "hex": "#e2cdb4",
+     "fotos": [
+      "power-6110-1",
+      "power-6110-2"
+     ],
+     "url": "https://www.lupo.com.br/products/top-power-basico-sem-costura",
+     "preco": 5790,
+     "tamanhos": [
+      {
+       "v": 68989313843283,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 68989313876051,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 68989313908819,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 68989313941587,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "9990",
+     "nome": "Preta",
+     "hex": "#1a1a1d",
+     "fotos": [
+      "power-9990-1",
+      "power-9990-2"
+     ],
+     "url": "https://www.lupo.com.br/products/top-power-feminino-lupo-56eq",
+     "preco": 5590,
+     "tamanhos": [
+      {
+       "v": 50522618396755,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50522618429523,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50522618462291,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50522618495059,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amamentacao",
+   "nome": "Sutiã de Amamentação Sem Costura",
+   "grupo": "Lingerie",
+   "trama": "seamless",
+   "resumo": "Feito para a rotina de quem amamenta.",
+   "porques": [
+    [
+     "Fecho click frontal",
+     "Praticidade na hora de amamentar."
+    ],
+    [
+     "Regulador de 5 posições",
+     "Acompanha as mudanças do corpo."
+    ],
+    [
+     "Sem aro e sem bojo",
+     "Nenhuma pressão no busto."
+    ]
+   ],
+   "sku": "41034-001",
+   "cores": [
+    {
+     "codigo": "9990",
+     "nome": "Preta",
+     "hex": "#1a1a1d",
+     "fotos": [
+      "amamentacao-9990-1",
+      "amamentacao-9990-2"
+     ],
+     "url": "https://www.lupo.com.br/products/sutia-de-amamentacao-feminino-lupo-3u8z",
+     "preco": 11390,
+     "tamanhos": [
+      {
+       "v": 50522624852051,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50522624884819,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50522624917587,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50522624950355,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "redutora",
+   "nome": "Calcinha Redutora Slim Sem Costura",
+   "grupo": "Lingerie",
+   "trama": "seamless",
+   "resumo": "Firme por dentro, invisível por fora.",
+   "porques": [
+    [
+     "Punho elástico largo",
+     "Adere ao corpo e define a cintura."
+    ],
+    [
+     "Invisível sob a roupa",
+     "Vale para vestido, saia, calça e short."
+    ],
+    [
+     "Easy care",
+     "Seca rápido e não precisa passar."
+    ]
+   ],
+   "sku": "41000-001",
+   "cores": [
+    {
+     "codigo": "6140",
+     "nome": "Natural Peach",
+     "hex": "#d9b9a0",
+     "fotos": [
+      "redutora-6140-1",
+      "redutora-6140-2"
+     ],
+     "url": "https://www.lupo.com.br/products/calcinha-redutora-slim-sem-costura",
+     "preco": 5790,
+     "tamanhos": [
+      {
+       "v": 50522733314131,
+       "t": "PP",
+       "n": "34",
+       "ok": false
+      },
+      {
+       "v": 50522733346899,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": false
+      },
+      {
+       "v": 50522733379667,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50522733412435,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": false
+      },
+      {
+       "v": 50522733445203,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "9990",
+     "nome": "Preta",
+     "hex": "#1a1a1d",
+     "fotos": [
+      "redutora-9990-1",
+      "redutora-9990-2"
+     ],
+     "url": "https://www.lupo.com.br/products/calcinha-redutora-adulto-microfibra-slim-loba-ld",
+     "preco": 5790,
+     "tamanhos": [
+      {
+       "v": 50522734231635,
+       "t": "PP",
+       "n": "34",
+       "ok": false
+      },
+      {
+       "v": 50522734264403,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50522734297171,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50522734329939,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50522734362707,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ribana",
+   "nome": "Blusa Regata Ribana",
+   "grupo": "Blusas",
+   "trama": "canelado",
+   "resumo": "Canelada, sem costura e com ajuste perfeito.",
+   "porques": [
+    [
+     "Malha canelada",
+     "Estica junto e volta para o lugar."
+    ],
+    [
+     "Sem costura lateral",
+     "Veste lisa, dentro ou fora da calça."
+    ],
+    [
+     "Estrutura leve",
+     "Boa sozinha, melhor ainda sob o blazer."
+    ]
+   ],
+   "sku": "45296-001",
+   "cores": [
+    {
+     "codigo": "2815",
+     "nome": "Royal",
+     "hex": "#2a2f8c",
+     "fotos": [
+      "ribana-2815-1",
+      "ribana-2815-2"
+     ],
+     "url": "https://www.lupo.com.br/products/blusa-regata-ribana-feminina-lupo-cnwf",
+     "preco": 11190,
+     "tamanhos": [
+      {
+       "v": 50521556680787,
+       "t": "M",
+       "n": "38 a 42",
+       "ok": true
+      },
+      {
+       "v": 50521556713555,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "7530",
+     "nome": "Canela",
+     "hex": "#4a2c28",
+     "fotos": [
+      "ribana-7530-1",
+      "ribana-7530-2"
+     ],
+     "url": "https://www.lupo.com.br/products/blusa-regata-ribana-feminina-lupo",
+     "preco": 11190,
+     "tamanhos": [
+      {
+       "v": 50521552584787,
+       "t": "M",
+       "n": "38 a 42",
+       "ok": true
+      },
+      {
+       "v": 46370468003923,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "1830",
+     "nome": "Off White",
+     "hex": "#efece6",
+     "fotos": [
+      "ribana-1830-1",
+      "ribana-1830-2"
+     ],
+     "url": "https://www.lupo.com.br/products/blusa-regata-ribana-feminina-lupo-h4cw",
+     "preco": 11190,
+     "tamanhos": [
+      {
+       "v": 50521556156499,
+       "t": "M",
+       "n": "38 a 42",
+       "ok": true
+      },
+      {
+       "v": 50521556189267,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "2980",
+     "nome": "Roxo",
+     "hex": "#6b2a86",
+     "fotos": [
+      "ribana-2980-1",
+      "ribana-2980-2"
+     ],
+     "url": "https://www.lupo.com.br/products/blusa-regata-ribana-feminina-lupo-nt5e",
+     "preco": 11190,
+     "tamanhos": [
+      {
+       "v": 50521557205075,
+       "t": "M",
+       "n": "38 a 42",
+       "ok": false
+      },
+      {
+       "v": 50521557237843,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "4831",
+     "nome": "Verde",
+     "hex": "#0f5a45",
+     "fotos": [
+      "ribana-4831-1",
+      "ribana-4831-2"
+     ],
+     "url": "https://www.lupo.com.br/products/blusa-regata-ribana-feminina-lupo-y18l",
+     "preco": 11790,
+     "tamanhos": [
+      {
+       "v": 50521553436755,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "3460",
+     "nome": "Amarelo",
+     "hex": "#f7c21a",
+     "fotos": [
+      "ribana-3460-1",
+      "ribana-3460-2"
+     ],
+     "url": "https://www.lupo.com.br/products/blusa-regata-ribana-feminina-lupo-ksf7",
+     "preco": 11790,
+     "tamanhos": [
+      {
+       "v": 50521552814163,
+       "t": "M",
+       "n": "38 a 42",
+       "ok": false
+      },
+      {
+       "v": 50521552846931,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "1110",
+     "nome": "Branca",
+     "hex": "#f7f7f9",
+     "fotos": [
+      "ribana-1110-1",
+      "ribana-1110-2"
+     ],
+     "url": "https://www.lupo.com.br/products/blusa-regata-ribana-feminina-lupo-gz1w",
+     "preco": 11190,
+     "tamanhos": [
+      {
+       "v": 50521555468371,
+       "t": "M",
+       "n": "38 a 42",
+       "ok": false
+      },
+      {
+       "v": 50521555501139,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "0730",
+     "nome": "Pomodoro",
+     "hex": "#ee2010",
+     "fotos": [
+      "ribana-0730-1",
+      "ribana-0730-2"
+     ],
+     "url": "https://www.lupo.com.br/products/blusa-regata-ribana-feminina-lupo-do69",
+     "preco": 11190,
+     "tamanhos": [
+      {
+       "v": 50521553240147,
+       "t": "M",
+       "n": "38 a 42",
+       "ok": false
+      },
+      {
+       "v": 50521553272915,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alcinha",
+   "nome": "Blusa Regata Alcinha",
+   "grupo": "Blusas",
+   "trama": "seamless",
+   "resumo": "A base que combina com tudo.",
+   "porques": [
+    [
+     "Sem costura",
+     "Mais conforto e ajuste perfeito."
+    ],
+    [
+     "Alças finas e fixas",
+     "Leve no ombro, discreta na roupa."
+    ],
+    [
+     "Com elastano",
+     "Acompanha o movimento."
+    ]
+   ],
+   "sku": "41600-001",
+   "cores": [
+    {
+     "codigo": "7530",
+     "nome": "Canela",
+     "hex": "#4a2c28",
+     "fotos": [
+      "alcinha-7530-1",
+      "alcinha-7530-2"
+     ],
+     "url": "https://www.lupo.com.br/products/regata-alcinha-feminina-lupo-hj9u",
+     "preco": 8190,
+     "tamanhos": [
+      {
+       "v": 50521536790611,
+       "t": "M",
+       "n": "38 a 42",
+       "ok": true
+      },
+      {
+       "v": 50521536823379,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "6140",
+     "nome": "Natural Peach",
+     "hex": "#d9bda6",
+     "fotos": [
+      "alcinha-6140-1",
+      "alcinha-6140-2"
+     ],
+     "url": "https://www.lupo.com.br/products/regata-alcinha-feminina-lupo-a9ag",
+     "preco": 8190,
+     "tamanhos": [
+      {
+       "v": 50521535742035,
+       "t": "M",
+       "n": "38 a 42",
+       "ok": true
+      },
+      {
+       "v": 50521535774803,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "9990",
+     "nome": "Preta",
+     "hex": "#1a1a1d",
+     "fotos": [
+      "alcinha-9990-1",
+      "alcinha-9990-2"
+     ],
+     "url": "https://www.lupo.com.br/products/regata-alcinha-feminina-lupo-lidf",
+     "preco": 8190,
+     "tamanhos": [
+      {
+       "v": 50521537347667,
+       "t": "M",
+       "n": "38 a 42",
+       "ok": true
+      },
+      {
+       "v": 50521537380435,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "duplo",
+   "nome": "Blusa Decote Duplo",
+   "grupo": "Blusas",
+   "trama": "canelado",
+   "ia": true,
+   "resumo": "Mais cobertura e sustentação numa blusa só.",
+   "porques": [
+    [
+     "Decote duplo",
+     "Segurança para o uso diário."
+    ],
+    [
+     "Malha estruturada",
+     "Segura o caimento o dia todo."
+    ],
+    [
+     "Sem costura",
+     "Ajuste perfeito ao corpo."
+    ]
+   ],
+   "sku": "45301-001",
+   "cores": [
+    {
+     "codigo": "5140",
+     "nome": "Rosa Suave",
+     "hex": "#f0c4d0",
+     "fotos": [
+      "duplo-5140-1",
+      "duplo-5140-2"
+     ],
+     "url": "https://www.lupo.com.br/products/blusa-decote-duplo-feminino-lupo-mzwn",
+     "preco": 13090,
+     "tamanhos": [
+      {
+       "v": 50521558319187,
+       "t": "M",
+       "n": "38 a 42",
+       "ok": true
+      },
+      {
+       "v": 50521558351955,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "3420",
+     "nome": "Amarelo",
+     "hex": "#f6dc74",
+     "fotos": [
+      "duplo-3420-1",
+      "duplo-3420-2"
+     ],
+     "url": "https://www.lupo.com.br/products/roupas-blusa-feminino-adulto-loba-x3x6",
+     "preco": 13090,
+     "tamanhos": [
+      {
+       "v": 50521557041235,
+       "t": "M",
+       "n": "38 a 42",
+       "ok": true
+      },
+      {
+       "v": 50521557074003,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "8384",
+     "nome": "Cinza",
+     "hex": "#93979f",
+     "fotos": [
+      "duplo-8384-1",
+      "duplo-8384-2"
+     ],
+     "url": "https://www.lupo.com.br/products/blusa-decote-duplo-feminino-lupo-hi2w",
+     "preco": 13090,
+     "tamanhos": [
+      {
+       "v": 50521559466067,
+       "t": "M",
+       "n": "38 a 42",
+       "ok": true
+      },
+      {
+       "v": 50521559498835,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tshirt",
+   "nome": "Camiseta Básica Algodão Feminina",
+   "grupo": "Blusas",
+   "trama": "algodao",
+   "resumo": "Algodão macio, caimento leve.",
+   "porques": [
+    [
+     "Algodão",
+     "Toque macio e pele respirando."
+    ],
+    [
+     "Caimento leve",
+     "Nem justa, nem larga demais."
+    ],
+    [
+     "Manga curta clássica",
+     "Do trabalho ao fim de semana."
+    ]
+   ],
+   "sku": "45150-001",
+   "cores": [
+    {
+     "codigo": "6360",
+     "nome": "Nude Bronze",
+     "hex": "#cf7a60",
+     "fotos": [
+      "tshirt-6360-1",
+      "tshirt-6360-2"
+     ],
+     "url": "https://www.lupo.com.br/products/camiseta-basica-algodao-feminina-lupo-k2q2",
+     "preco": 8890,
+     "tamanhos": [
+      {
+       "v": 50521549799507,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50521549832275,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50521549865043,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50521549897811,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "1110",
+     "nome": "Branca",
+     "hex": "#f7f7f9",
+     "fotos": [
+      "tshirt-1110-1",
+      "tshirt-1110-2"
+     ],
+     "url": "https://www.lupo.com.br/products/camiseta-basica-algodao-feminina-lupo",
+     "preco": 8890,
+     "tamanhos": [
+      {
+       "v": 50521547472979,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50521547505747,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50521547538515,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50521547571283,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "9990",
+     "nome": "Preta",
+     "hex": "#1a1a1d",
+     "fotos": [
+      "tshirt-9990-1",
+      "tshirt-9990-2"
+     ],
+     "url": "https://www.lupo.com.br/products/camiseta-basica-algodao-feminina-lupo-jym6",
+     "preco": 8890,
+     "tamanhos": [
+      {
+       "v": 50521550749779,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50521550782547,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50521550815315,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50521550848083,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "camiseta-m",
+   "nome": "Camiseta Algodão Masculina",
+   "grupo": "Blusas",
+   "trama": "algodao",
+   "resumo": "Algodão com elastano em cor viva.",
+   "porques": [
+    [
+     "Algodão com elastano",
+     "Toque macio que acompanha o movimento."
+    ],
+    [
+     "Cores intensas",
+     "Verde e Amarelo Ouro, sem medo."
+    ],
+    [
+     "Gola redonda",
+     "Básica do jeito certo."
+    ]
+   ],
+   "sku": "75041-901",
+   "cores": [
+    {
+     "codigo": "3640",
+     "nome": "Amarelo Ouro",
+     "hex": "#fdb913",
+     "fotos": [
+      "camiseta-m-3640-1",
+      "camiseta-m-3640-2"
+     ],
+     "url": "https://www.lupo.com.br/products/camiseta-algodao-masculina-lupo",
+     "preco": 8390,
+     "tamanhos": [
+      {
+       "v": 50521559859283,
+       "t": "P",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50521559892051,
+       "t": "M",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50521559924819,
+       "t": "G",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50521559957587,
+       "t": "GG",
+       "n": "",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "4831",
+     "nome": "Verde",
+     "hex": "#0f4a44",
+     "fotos": [
+      "camiseta-m-4831-1",
+      "camiseta-m-4831-2"
+     ],
+     "url": "https://www.lupo.com.br/products/camiseta-algodao-masculina-lupo-v8e6",
+     "preco": 8390,
+     "tamanhos": [
+      {
+       "v": 50521561727059,
+       "t": "P",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50521561759827,
+       "t": "M",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50521561792595,
+       "t": "G",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50521561825363,
+       "t": "GG",
+       "n": "",
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boxer",
+   "nome": "Boxer Tecnofusão Micromodal",
+   "grupo": "Cuecas",
+   "trama": "fusao",
+   "resumo": "Soldada, não costurada.",
+   "porques": [
+    [
+     "Tecnofusão",
+     "A peça é toda soldada: não há costura para atritar."
+    ],
+    [
+     "Micromodal",
+     "Fibra leve, com toque muito macio."
+    ],
+    [
+     "Com elastano",
+     "Ajusta e fica no lugar."
+    ]
+   ],
+   "sku": "18463-001",
+   "cores": [
+    {
+     "codigo": "8670",
+     "nome": "Grafite",
+     "hex": "#4a4856",
+     "fotos": [
+      "boxer-8670-1",
+      "boxer-8670-2"
+     ],
+     "url": "https://www.lupo.com.br/products/cueca-boxer-tecnofusao-masculina-lupo-luj8",
+     "preco": 8190,
+     "tamanhos": [
+      {
+       "v": 50523121320019,
+       "t": "P",
+       "n": "38 a 40",
+       "ok": true
+      },
+      {
+       "v": 50523121352787,
+       "t": "M",
+       "n": "42 a 44",
+       "ok": true
+      },
+      {
+       "v": 50523121385555,
+       "t": "G",
+       "n": "46 a 48",
+       "ok": true
+      },
+      {
+       "v": 50523121418323,
+       "t": "GG",
+       "n": "50 a 52",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "9990",
+     "nome": "Preta",
+     "hex": "#1a1a1d",
+     "fotos": [
+      "boxer-9990-1",
+      "boxer-9990-2"
+     ],
+     "url": "https://www.lupo.com.br/products/cueca-boxer-tecnofusao-masculina-lupo-rrse",
+     "preco": 8190,
+     "tamanhos": [
+      {
+       "v": 50523122008147,
+       "t": "P",
+       "n": "38 a 40",
+       "ok": true
+      },
+      {
+       "v": 50523122040915,
+       "t": "M",
+       "n": "42 a 44",
+       "ok": false
+      },
+      {
+       "v": 50523122073683,
+       "t": "G",
+       "n": "46 a 48",
+       "ok": true
+      },
+      {
+       "v": 50523122106451,
+       "t": "GG",
+       "n": "50 a 52",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "codigo": "8340",
+     "nome": "Gelo",
+     "hex": "#dcd8e2",
+     "fotos": [
+      "boxer-8340-1",
+      "boxer-8340-2"
+     ],
+     "url": "https://www.lupo.com.br/products/cueca-boxer-tecnofusao-masculina-lupo",
+     "preco": 8190,
+     "tamanhos": [
+      {
+       "v": 50523119747155,
+       "t": "P",
+       "n": "38 a 40",
+       "ok": true
+      },
+      {
+       "v": 50523119779923,
+       "t": "M",
+       "n": "42 a 44",
+       "ok": true
+      },
+      {
+       "v": 50523119812691,
+       "t": "G",
+       "n": "46 a 48",
+       "ok": true
+      },
+      {
+       "v": 50523119845459,
+       "t": "GG",
+       "n": "50 a 52",
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "samba",
+   "nome": "Samba-Canção Tecido Plano",
+   "grupo": "Cuecas",
+   "trama": "algodao",
+   "resumo": "Clássica, larga e 100% algodão.",
+   "porques": [
+    [
+     "100% algodão",
+     "Tecido plano, suave e fresco."
+    ],
+    [
+     "Elástico embutido",
+     "Toque zero na pele, sem apertar."
+    ],
+    [
+     "Abertura frontal",
+     "Prática como sempre foi."
+    ]
+   ],
+   "sku": "18612-001",
+   "cores": [
+    {
+     "codigo": "2390",
+     "nome": "Azul Jeans",
+     "hex": "#8fb2e4",
+     "fotos": [
+      "samba-2390-1",
+      "samba-2390-2"
+     ],
+     "url": "https://www.lupo.com.br/products/samba-cancao-com-abertura-algodao-masculina-lupo-3t40",
+     "preco": 7290,
+     "tamanhos": [
+      {
+       "v": 50523138457683,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50523138490451,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50523138523219,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50523138555987,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "9990",
+     "nome": "Preta",
+     "hex": "#1a1a1d",
+     "fotos": [
+      "samba-9990-1",
+      "samba-9990-2"
+     ],
+     "url": "https://www.lupo.com.br/products/samba-cancao-com-abertura-algodao-masculina-lupo-zf32",
+     "preco": 7290,
+     "tamanhos": [
+      {
+       "v": 50523139833939,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50523139866707,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": false
+      },
+      {
+       "v": 50523139899475,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": false
+      },
+      {
+       "v": 50523139932243,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meia",
+   "nome": "Meia Cano Longo Algodão Masculina",
+   "grupo": "Meias",
+   "trama": "algodao",
+   "resumo": "A peça que começou tudo, em 1921.",
+   "porques": [
+    [
+     "Calcanhar verdadeiro",
+     "Encaixa no pé e não gira dentro do sapato."
+    ],
+    [
+     "Algodão sem aditivos químicos",
+     "Mais gentil com a pele."
+    ],
+    [
+     "Cano de 23 cm",
+     "Cobre a canela quando você senta."
+    ]
+   ],
+   "sku": "01210-201",
+   "cores": [
+    {
+     "codigo": "7460",
+     "nome": "Caramelo",
+     "hex": "#a4512a",
+     "fotos": [
+      "meia-7460-1",
+      "meia-7460-2"
+     ],
+     "url": "https://www.lupo.com.br/products/meias-sportwear-masculino-adulto-lupo-9iy5",
+     "preco": 2290,
+     "tamanhos": [
+      {
+       "v": 50521893765203,
+       "t": "37 a 44",
+       "n": "",
+       "ok": false
+      },
+      {
+       "v": 50521893732435,
+       "t": "45 a 48",
+       "n": "",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "0799",
+     "nome": "Persian",
+     "hex": "#1f5d73",
+     "fotos": [
+      "meia-0799-1",
+      "meia-0799-2"
+     ],
+     "url": "https://www.lupo.com.br/products/meias-sportwear-masculino-adulto-lupo",
+     "preco": 2290,
+     "tamanhos": [
+      {
+       "v": 50521890160723,
+       "t": "37 a 44",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50521890127955,
+       "t": "45 a 48",
+       "n": "",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "6550",
+     "nome": "Bege",
+     "hex": "#b9b3a0",
+     "fotos": [
+      "meia-6550-1",
+      "meia-6550-2"
+     ],
+     "url": "https://www.lupo.com.br/products/meia-cano-longo-algodao-masculina-lupo-jwky",
+     "preco": 2190,
+     "tamanhos": [
+      {
+       "v": 50521892520019,
+       "t": "37 a 44",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50521892487251,
+       "t": "45 a 48",
+       "n": "",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "2800",
+     "nome": "Marinho",
+     "hex": "#232c44",
+     "fotos": [
+      "meia-2800-1",
+      "meia-2800-2"
+     ],
+     "url": "https://www.lupo.com.br/products/meia-cano-longo-algodao-masculina-lupo-h43f",
+     "preco": 2190,
+     "tamanhos": [
+      {
+       "v": 50521891831891,
+       "t": "37 a 44",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50521891799123,
+       "t": "45 a 48",
+       "n": "",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "9990",
+     "nome": "Preta",
+     "hex": "#1f1b1f",
+     "fotos": [
+      "meia-9990-1",
+      "meia-9990-2"
+     ],
+     "url": "https://www.lupo.com.br/products/meia-cano-longo-algodao-masculina-lupo-2djc",
+     "preco": 2190,
+     "tamanhos": [
+      {
+       "v": 50521895764051,
+       "t": "37 a 44",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50521895731283,
+       "t": "45 a 48",
+       "n": "",
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "compressao",
+   "nome": "Meia Compressão Suave Masculina",
+   "grupo": "Meias",
+   "trama": "canelado",
+   "resumo": "Para quem passa o dia em pé ou viajando.",
+   "porques": [
+    [
+     "14 a 16 mmHg",
+     "Compressão graduada que auxilia a circulação."
+    ],
+    [
+     "Pernas mais leves",
+     "Reduz a sensação de cansaço e inchaço."
+    ],
+    [
+     "Cano extralongo",
+     "Modelo 3/4, até abaixo do joelho."
+    ]
+   ],
+   "sku": "55000-002",
+   "cores": [
+    {
+     "codigo": "9990",
+     "nome": "Preta",
+     "hex": "#1a1a1d",
+     "fotos": [
+      "compressao-9990-1",
+      "compressao-9990-2"
+     ],
+     "url": "https://www.lupo.com.br/products/meia-cano-extralongo-compressao-masculina-lupo-6ie8",
+     "preco": 12190,
+     "tamanhos": [
+      {
+       "v": 50522240548947,
+       "t": "36 a 38",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522240581715,
+       "t": "39 a 41",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522240614483,
+       "t": "42 a 44",
+       "n": "",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "8710",
+     "nome": "Chumbo",
+     "hex": "#45414d",
+     "fotos": [
+      "compressao-8710-1",
+      "compressao-8710-2"
+     ],
+     "url": "https://www.lupo.com.br/products/meia-cano-extralongo-compressao-masculina-lupo-quq5",
+     "preco": 12190,
+     "tamanhos": [
+      {
+       "v": 50522239893587,
+       "t": "36 a 38",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522239926355,
+       "t": "39 a 41",
+       "n": "",
+       "ok": false
+      },
+      {
+       "v": 50522239959123,
+       "t": "42 a 44",
+       "n": "",
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pijama-m",
+   "nome": "Pijama Curto Masculino Modal",
+   "grupo": "Pijamas",
+   "trama": "algodao",
+   "ia": true,
+   "resumo": "Modal: toque gelado para noite quente.",
+   "porques": [
+    [
+     "Modal",
+     "Absorve o suor e deixa a pele respirar."
+    ],
+    [
+     "Caimento fluido",
+     "Não prende quando você se mexe."
+    ],
+    [
+     "Do P ao XG",
+     "Mesma peça, cinco tamanhos."
+    ]
+   ],
+   "sku": "28671-900",
+   "cores": [
+    {
+     "codigo": "2013",
+     "nome": "Azul Índigo",
+     "hex": "#33456f",
+     "fotos": [
+      "pijama-m-2013-1",
+      "pijama-m-2013-2"
+     ],
+     "url": "https://www.lupo.com.br/products/pijamas-pijama-masculino-adulto-lupo-2nob",
+     "preco": 19490,
+     "tamanhos": [
+      {
+       "v": 50521712492627,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50521712525395,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50521712558163,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50521712590931,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      },
+      {
+       "v": 50521712623699,
+       "t": "XG",
+       "n": "52 a 54",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "8475",
+     "nome": "Cinza Escuro",
+     "hex": "#4b4c50",
+     "fotos": [
+      "pijama-m-8475-1",
+      "pijama-m-8475-2"
+     ],
+     "url": "https://www.lupo.com.br/products/pijamas-pijama-masculino-adulto-lupo-69b1",
+     "preco": 19490,
+     "tamanhos": [
+      {
+       "v": 50521713246291,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50521713279059,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50521713311827,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50521713344595,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      },
+      {
+       "v": 50521713377363,
+       "t": "XG",
+       "n": "52 a 54",
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pijama-f",
+   "nome": "Pijama Curto Feminino Modal",
+   "grupo": "Pijamas",
+   "trama": "algodao",
+   "ia": true,
+   "resumo": "Regata e short em modal de toque gelado.",
+   "porques": [
+    [
+     "Modal",
+     "Macio, respirável e fresco a noite toda."
+    ],
+    [
+     "Alças largas",
+     "Conforto e mais cobertura."
+    ],
+    [
+     "Short solto",
+     "Liberdade para dormir de qualquer jeito."
+    ]
+   ],
+   "sku": "24715-900",
+   "cores": [
+    {
+     "codigo": "2013",
+     "nome": "Azul Índigo",
+     "hex": "#4a6288",
+     "fotos": [
+      "pijama-f-2013-1",
+      "pijama-f-2013-2"
+     ],
+     "url": "https://www.lupo.com.br/products/pijamas-short-doll-feminino-adulto-lupo-5nkz",
+     "preco": 14890,
+     "tamanhos": [
+      {
+       "v": 50521691455571,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50521691488339,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50521691521107,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50521691553875,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      },
+      {
+       "v": 50521691586643,
+       "t": "XG",
+       "n": "52 a 54",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "8475",
+     "nome": "Cinza Escuro",
+     "hex": "#4b4c50",
+     "fotos": [
+      "pijama-f-8475-1",
+      "pijama-f-8475-2"
+     ],
+     "url": "https://www.lupo.com.br/products/pijamas-short-doll-feminino-adulto-lupo-jicy",
+     "preco": 14890,
+     "tamanhos": [
+      {
+       "v": 50521692340307,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50521692373075,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": true
+      },
+      {
+       "v": 50521692405843,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 50521692438611,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      },
+      {
+       "v": 50521692471379,
+       "t": "XG",
+       "n": "52 a 54",
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amazing",
+   "nome": "Pijama Curto Amazing Family Feminino",
+   "grupo": "Pijamas",
+   "trama": "algodao",
+   "resumo": "O pijama que a família inteira combina.",
+   "porques": [
+    [
+     "100% algodão",
+     "Malha flamê macia e respirável."
+    ],
+    [
+     "Versões para todos",
+     "Adultos e crianças usam a mesma estampa."
+    ],
+    [
+     "Acabamento colorido",
+     "Punhos e short em contraste."
+    ]
+   ],
+   "sku": "24727-001",
+   "cores": [
+    {
+     "codigo": "6095",
+     "nome": "Areia",
+     "hex": "#f2ede2",
+     "fotos": [
+      "amazing-6095-1",
+      "amazing-6095-2"
+     ],
+     "url": "https://www.lupo.com.br/products/pijama-curto-amazing-family-feminino-lupo",
+     "preco": 13090,
+     "tamanhos": [
+      {
+       "v": 50521691619411,
+       "t": "P",
+       "n": "36 a 38",
+       "ok": true
+      },
+      {
+       "v": 50521691652179,
+       "t": "M",
+       "n": "40 a 42",
+       "ok": false
+      },
+      {
+       "v": 50521691684947,
+       "t": "G",
+       "n": "44 a 46",
+       "ok": true
+      },
+      {
+       "v": 46370479210579,
+       "t": "GG",
+       "n": "48 a 50",
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moema",
+   "nome": "Tênis Slim Moema Feminino",
+   "grupo": "Tênis",
+   "trama": "seamless",
+   "resumo": "Retrô, fino e com sola translúcida.",
+   "porques": [
+    [
+     "Shape slim",
+     "Linhas retas e visual retrô."
+    ],
+    [
+     "Camurça e laminado",
+     "Duas texturas no mesmo cabedal."
+    ],
+    [
+     "Palmilha de PU",
+     "Macia para andar o dia inteiro."
+    ]
+   ],
+   "sku": "88010-002",
+   "cores": [
+    {
+     "codigo": "6022",
+     "nome": "Palha",
+     "hex": "#d9a860",
+     "fotos": [
+      "moema-6022-1",
+      "moema-6022-2"
+     ],
+     "url": "https://www.lupo.com.br/products/tenis-unissex-lupo-18mi",
+     "preco": 29990,
+     "tamanhos": [
+      {
+       "v": 50522791379027,
+       "t": "34",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522791411795,
+       "t": "35",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522791444563,
+       "t": "36",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522791477331,
+       "t": "37",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522791510099,
+       "t": "38",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522791542867,
+       "t": "39",
+       "n": "",
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amazonia",
+   "nome": "Tênis Atelier Amazônia Feminino",
+   "grupo": "Tênis",
+   "trama": "seamless",
+   "resumo": "Dois cadarços, duas cores.",
+   "porques": [
+    [
+     "Cadarço duplo",
+     "Um no tom do tênis, outro em contraste."
+    ],
+    [
+     "Palmilha bidensidade",
+     "Duas densidades de espuma sob o pé."
+    ],
+    [
+     "Tons neutros",
+     "Combina com o que você já tem."
+    ]
+   ],
+   "sku": "88008-002",
+   "cores": [
+    {
+     "codigo": "6008",
+     "nome": "Creme",
+     "hex": "#e8d9bf",
+     "fotos": [
+      "amazonia-6008-1",
+      "amazonia-6008-2"
+     ],
+     "url": "https://www.lupo.com.br/products/tenis-unissex-lupo-w4ow",
+     "preco": 24990,
+     "tamanhos": [
+      {
+       "v": 50522788954195,
+       "t": "34",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522788986963,
+       "t": "35",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522789019731,
+       "t": "36",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522789052499,
+       "t": "37",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522789085267,
+       "t": "38",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522789118035,
+       "t": "39",
+       "n": "",
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trancoso",
+   "nome": "Tênis Basic Trancoso Feminino",
+   "grupo": "Tênis",
+   "trama": "seamless",
+   "resumo": "Esportivo clássico, uso urbano.",
+   "porques": [
+    [
+     "Solado marcado",
+     "Mais aderência e segurança ao caminhar."
+    ],
+    [
+     "Recortes em camurça",
+     "Contraste de texturas."
+    ],
+    [
+     "Palmilha bidensidade",
+     "Duas densidades de espuma sob o pé."
+    ]
+   ],
+   "sku": "88006-002",
+   "cores": [
+    {
+     "codigo": "6670",
+     "nome": "Cáqui",
+     "hex": "#b98d5b",
+     "fotos": [
+      "trancoso-6670-1",
+      "trancoso-6670-2"
+     ],
+     "url": "https://www.lupo.com.br/products/tenis-unissex-lupo-ts6h",
+     "preco": 24990,
+     "tamanhos": [
+      {
+       "v": 50522784235603,
+       "t": "34",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522784268371,
+       "t": "35",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522784301139,
+       "t": "36",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522784333907,
+       "t": "37",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522784366675,
+       "t": "38",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522784399443,
+       "t": "39",
+       "n": "",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "8300",
+     "nome": "Cinza Chumbo",
+     "hex": "#c9c5bd",
+     "fotos": [
+      "trancoso-8300-1",
+      "trancoso-8300-2"
+     ],
+     "url": "https://www.lupo.com.br/products/tenis-unissex-lupo-sx6p",
+     "preco": 24990,
+     "tamanhos": [
+      {
+       "v": 50522785513555,
+       "t": "34",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522785546323,
+       "t": "35",
+       "n": "",
+       "ok": false
+      },
+      {
+       "v": 50522785579091,
+       "t": "36",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522785611859,
+       "t": "37",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522785644627,
+       "t": "38",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522785677395,
+       "t": "39",
+       "n": "",
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leblon",
+   "nome": "Tênis Flow Leblon Masculino",
+   "grupo": "Tênis",
+   "trama": "seamless",
+   "resumo": "Calça sem amarrar.",
+   "porques": [
+    [
+     "Cadarço elástico",
+     "Dispensa amarração: calçou, saiu."
+    ],
+    [
+     "Palmilha de EVA",
+     "Leve e com bom amortecimento."
+    ],
+    [
+     "Visual monocromático",
+     "Vai da reunião ao passeio."
+    ]
+   ],
+   "sku": "88005-002",
+   "cores": [
+    {
+     "codigo": "9990",
+     "nome": "Preta",
+     "hex": "#1a1a1d",
+     "fotos": [
+      "leblon-9990-1",
+      "leblon-9990-2"
+     ],
+     "url": "https://www.lupo.com.br/products/tenis-unissex-lupo-xktn",
+     "preco": 37990,
+     "tamanhos": [
+      {
+       "v": 50522787086419,
+       "t": "38",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522787119187,
+       "t": "39",
+       "n": "",
+       "ok": false
+      },
+      {
+       "v": 50522787151955,
+       "t": "40",
+       "n": "",
+       "ok": false
+      },
+      {
+       "v": 50522787184723,
+       "t": "41",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522787217491,
+       "t": "42",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522787250259,
+       "t": "43",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522787283027,
+       "t": "44",
+       "n": "",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "codigo": "1830",
+     "nome": "Off White",
+     "hex": "#e9e7e2",
+     "fotos": [
+      "leblon-1830-1",
+      "leblon-1830-2"
+     ],
+     "url": "https://www.lupo.com.br/products/tenis-unissex-lupo-ykf2",
+     "preco": 37990,
+     "tamanhos": [
+      {
+       "v": 50522784694355,
+       "t": "38",
+       "n": "",
+       "ok": false
+      },
+      {
+       "v": 50522784727123,
+       "t": "39",
+       "n": "",
+       "ok": false
+      },
+      {
+       "v": 50522784759891,
+       "t": "40",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522784792659,
+       "t": "41",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522784825427,
+       "t": "42",
+       "n": "",
+       "ok": true
+      },
+      {
+       "v": 50522784858195,
+       "t": "43",
+       "n": "",
+       "ok": false
+      },
+      {
+       "v": 50522784890963,
+       "t": "44",
+       "n": "",
+       "ok": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
