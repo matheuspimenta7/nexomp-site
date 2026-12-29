@@ -4,15 +4,15 @@
 @import '@fontsource/barlow/latin-700.css';
 
 /* Lupo: um fio contínuo. As cores de campo saem dos tecidos; o azul é o da marca. */
-:root {
+:root { --selo: calc(30px + env(safe-area-inset-bottom));
   color-scheme: light;
   --tinta: #101116; --papel: #fff; --estudio: #e6e7ec; --cinza: #565a66;
   --azul: #0a6ea6; --azul-claro: #1b9ad6;
   --lado: max(5vw, 18px);
   --curva: cubic-bezier(.2, .8, .2, 1);
-  --alt: 100vh;
+  --alt: calc(100vh - var(--selo));
 }
-@supports (height: 100svh) { :root { --alt: 100svh; } }
+@supports (height: 100svh) { :root { --alt: calc(100svh - var(--selo)); } }
 *, *::before, *::after { box-sizing: border-box; min-width: 0; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 72px; background: var(--papel); }
 html.lenis, html.lenis body { height: auto; }
@@ -46,6 +46,10 @@ a { color: inherit; }
 .bt[disabled] { opacity: .45; pointer-events: none; }
 .acoes { display: flex; flex-wrap: wrap; gap: 10px; }
 .mini { min-height: 44px; padding: 0 20px; font-size: 15px; }
+
+/* Aviso sempre visível: a página não pode ser confundida com a oficial. */
+.selo { position: fixed; z-index: 60; inset: auto 0 0; height: var(--selo); padding-bottom: env(safe-area-inset-bottom); margin: 0; display: grid; place-items: center; background: #ffd23e; color: #101116; font-size: 14px; line-height: 1; font-weight: 600; max-width: none; }
+body { padding-bottom: var(--selo); }
 
 /* Topo */
 .topo { position: fixed; z-index: 50; inset: 0 0 auto; display: flex; align-items: center; gap: 28px; padding: 14px var(--lado); padding-top: max(14px, env(safe-area-inset-top)); color: #fff; transition: transform .5s var(--curva), background .3s, color .3s; }
@@ -261,7 +265,7 @@ dialog { border: 0; padding: 0; color: var(--tinta); background: #fff; } dialog:
 
 .sacola { margin: 0 0 0 auto; width: min(460px, 100vw); max-width: none; height: 100dvh; max-height: none; } .sacola[open] { display: flex; flex-direction: column; } .sacola h2 { font-size: 34px; padding: 22px 70px 14px 22px; } .sacola ul { flex: 1; overflow-y: auto; padding: 0 22px; overscroll-behavior: contain; } .sacola li { display: grid; grid-template-columns: 78px 1fr auto; gap: 14px; padding: 12px 0; align-items: center; } .sacola li img { border-radius: 10px; aspect-ratio: 3 / 4; object-fit: cover; } .sacola li b { display: block; line-height: 1.2; } .sacola li span { color: var(--cinza); font-size: 15px; } .qtd { display: flex; align-items: center; margin-left: -12px; } .qtd button { width: 44px; height: 44px; font-size: 22px; } .qtd output { min-width: 18px; text-align: center; font-weight: 600; }
 .sac-pe { padding: 16px 22px max(20px, env(safe-area-inset-bottom)); border-top: 6px double #c9ccd6; } .frete { height: 8px; border-radius: 9px; background: var(--estudio); overflow: hidden; margin: 8px 0 14px; } .frete i { display: block; height: 100%; background: var(--azul); border-radius: 9px; transform-origin: 0 0; transition: transform .7s var(--curva); } .sac-tot { display: flex; justify-content: space-between; font-size: 22px; font-weight: 600; margin-bottom: 12px; } .sac-pe .bt { width: 100%; } .sac-pe small { display: block; margin-top: 10px; color: var(--cinza); font-size: 14px; line-height: 1.4; } .sac-pe label { display: flex; gap: 10px; align-items: center; min-height: 44px; } .sac-pe input { width: 20px; height: 20px; accent-color: var(--azul); } .vazia { padding: 0 22px; flex: 1; } .vazia .bt { margin-top: 18px; }
-.recado { position: fixed; z-index: 70; left: 50%; bottom: max(24px, env(safe-area-inset-bottom)); transform: translate(-50%, calc(100% + 60px)); background: var(--tinta); color: #fff; padding: 13px 24px; border-radius: 99px; font-weight: 500; transition: transform .5s var(--curva); width: max-content; max-width: calc(100% - 40px); text-align: center; box-shadow: 0 0 0 1.5px #fff; } .recado.on { transform: translate(-50%, 0); }
+.recado { position: fixed; z-index: 70; left: 50%; bottom: calc(var(--selo) + 16px); transform: translate(-50%, calc(100% + 60px)); background: var(--tinta); color: #fff; padding: 13px 24px; border-radius: 99px; font-weight: 500; transition: transform .5s var(--curva); width: max-content; max-width: calc(100% - 40px); text-align: center; box-shadow: 0 0 0 1.5px #fff; } .recado.on { transform: translate(-50%, 0); }
 
 /* Sem movimento: tudo vira página comum, na ordem de leitura. */
 @media (prefers-reduced-motion: reduce) {
