@@ -1,0 +1,27 @@
+{
+  "name": "lupo-conceito",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "catalogo": "node scripts/catalogo.mjs",
+    "imagens": "node scripts/imagens.mjs",
+    "dev": "vite --port=3100 --host=0.0.0.0",
+    "build": "vite build",
+    "build:unico": "vite build --mode unico",
+    "preview": "vite preview --port=3100",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "^6.0.1",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.32"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "sharp": "^0.35.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}

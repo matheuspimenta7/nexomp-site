@@ -1,0 +1,6 @@
+node_modules/
+dist/
+dist-unico/
+# Fotos do catálogo pertencem à Lupo: não vão para o repositório público.
+# Para gerar de novo: npm run imagens
+src/img/
